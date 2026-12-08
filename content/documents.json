@@ -107,6 +107,102 @@
       "id": "elections",
       "name": "Elections",
       "types": [
+{
+    "id":  "election-documents",
+    "name":  "Election Information and Documents",
+    "files":  [
+                  {
+                      "label":  "Hart County Commission and School Board Districting",
+                      "href":  "https://hartcountyga.gov/documents/bocminutes/hartccsb-draft1-2022-11x17s.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Recount Notice",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/recount%20notice.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Notice of Consolidation and Canvassing",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/Notice%20of%20consolidation%20and%20canvassing.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Notice of Processing Ballots",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/Notice%20of%20Processing%20Ballots.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Audit Results",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/Screenshot%202026-05-29%20145711.png",
+                      "fileType":  "Image",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Sample Ballots",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/sample%20ballots.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "May 19, 2026 Election Summary Report",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/100_.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Certification of Returns",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/CERTIFICATION.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "RLA Notice 2026",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/RLA%20notice%202026%2005%2019.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "2026 Election Calendar",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/",
+                      "fileType":  "Web link",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Voting Checklist",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/VOTING%20CHECKLIST%20.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Are You Election Ready?",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/ARE%20YOU%20ELECTION%20READY.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Hart County Precinct Addresses",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/Hart%20County%20Precinct%20addresses.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label": "House Bill 1018 - Powers and Duties of the Board",
+                      "href":  "https://hartcountyga.gov/documents/hb1018.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  },
+                  {
+                      "label":  "Bylaws of the Board of Elections",
+                      "href":  "https://hartcountyga.gov/documents/electionsboarddocs/BdofElectionsBylaws.pdf",
+                      "fileType":  "PDF",
+                      "showIn":  "forms"
+                  }
+              ]
+},
         {
           "id": "applications",
           "name": "Applications",

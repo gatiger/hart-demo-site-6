@@ -47,10 +47,7 @@ function renderElectionsPage(data){
     const shown = safe(phone);
     const tel = safe(raw || shown.replace(/[^\d+]/g, ""));
     if (!shown) return "";
-    return `
-      <span class="phoneDesktop">${escapeHtml(shown)}</span>
-      <a class="phoneMobile inlineLink" href="tel:${escapeAttr(tel)}">${escapeHtml(shown)}</a>
-    `;
+    return `<span class="phoneDesktop">${escapeHtml(shown)}</span><a class="phoneMobile inlineLink" href="tel:${escapeAttr(tel)}">${escapeHtml(shown)}</a>`;
   }
 
   function renderContact(contact){
@@ -74,6 +71,7 @@ function renderElectionsPage(data){
 
     const phone = safe(contact.phone);
     const fax = safe(contact.fax);
+    const email = safe(contact.email);
 
     mount.innerHTML = `
       <div class="contactList">
@@ -97,6 +95,13 @@ function renderElectionsPage(data){
             <div class="contactValue">${escapeHtml(fax)}</div>
           </div>
         ` : ""}
+
+        ${email ? `
+          <div class="contactItem">
+            <span class="contactLabel">Email</span>
+            <div class="contactValue"><a class="inlineLink" href="mailto:${escapeAttr(email)}">${escapeHtml(email)}</a></div>
+          </div>
+        ` : ""}
       </div>
     `;
   }
@@ -113,6 +118,7 @@ function renderElectionsPage(data){
             <div class="person">
               <div class="personName">${escapeHtml(safe(person.name))}</div>
               ${safe(person.role) ? `<div class="personRole">${escapeHtml(safe(person.role))}</div>` : ""}
+              ${safe(person.email) ? `<div class="personEmail"><a class="inlineLink" href="mailto:${escapeAttr(safe(person.email))}">${escapeHtml(safe(person.email))}</a></div>` : ""}
             </div>
           `).join("")}
         </div>
@@ -127,7 +133,7 @@ function renderElectionsPage(data){
     mount.innerHTML = items.map(item => `
       <a
         class="documentLink"
-        href="${escapeAttr(safe(item.url))}"
+        href="${escapeAttr("forms.html?doc=" + encodeURIComponent(safe(item.url)))}"
         ${item.external ? 'target="_blank" rel="noopener noreferrer"' : ""}
       >${escapeHtml(safe(item.title))}</a>
     `).join("");

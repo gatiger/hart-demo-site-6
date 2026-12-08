@@ -390,7 +390,7 @@ function renderFileDetails(file, categoryName, typeName) {
   }
 
   const href = safeText(file.href);
-  setViewerActions(href);
+  setViewerActions(href, safeText(file.fileType));
 
   const fileType = safeText(file.fileType).toLowerCase();
   const canPreviewPdf = href && (fileType === "pdf" || href.toLowerCase().endsWith(".pdf"));
@@ -406,7 +406,7 @@ function renderFileDetails(file, categoryName, typeName) {
     fallback.innerHTML = `
       <p>
         Preview is not available for this file type here.
-        Use the “Open PDF (Print or Save)” link above or below to view it.
+        Use the link above or below to open the original file or page.
       </p>
     `;
   }
@@ -462,7 +462,7 @@ function expandTreeForFile(categoryName, typeName) {
   });
 }
 
-function setViewerActions(href) {
+function setViewerActions(href, fileType = "PDF") {
   const topWrap = document.getElementById("formsViewerActionsTop");
   const bottomWrap = document.getElementById("formsViewerActionsBottom");
 
@@ -479,7 +479,12 @@ function setViewerActions(href) {
   if (bottomWrap) bottomWrap.hidden = false;
 
   [openTop, openBottom].forEach(link => {
-    if (link) link.href = href;
+    if (link) {
+      link.href = href;
+      link.textContent = fileType.toLowerCase() === "pdf"
+        ? "Open PDF (Print or Save)"
+        : "Open original file or link";
+    }
   });
 }
 

@@ -11,6 +11,7 @@
     "phone": "706-376-8911",
     "phone_raw": "17063768911",
     "fax": "706-376-1694",
+    "email": "elections@hartcountyga.gov",
     "office_hours": [
       "Monday – Friday",
       "8:00 AM – 12:00 PM",
@@ -39,12 +40,14 @@
       "title": "Office Staff",
       "items": [
         {
-          "name": "Robin Webb",
-          "role": "Elections Coordinator"
+          "name": "Lacey Sanders",
+          "role": "Elections Coordinator",
+          "email": "lsanders@hartcountyga.gov"
         },
         {
-          "name": "Lacey Sanders",
-          "role": "Elections Clerk to Staff"
+          "name": "Renee Tillman",
+          "role": "Elections Clerk to Staff",
+          "email": "rtillman@hartcountyga.gov"
         }
       ]
     }
