@@ -15,6 +15,16 @@
   margin-top: 16px;
 }
 
+/* Directory card header spacing */
+.directoryPage .dirCard > .cardHeader {
+  padding: 1.5rem 1.5rem 1rem;
+}
+
+@media (max-width: 640px) {
+  .directoryPage .dirCard > .cardHeader {
+    padding: 1rem 1rem 0.875rem;
+  }
+}
 /* ===== LIST ===== */
 
 .dirList{
@@ -112,4 +122,29 @@
   .dirList{
     padding: 0 1rem 1rem;
   }
+}
+/* Directory search field styling */
+.directoryPage .directoryIntroSearch .field {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.625rem 0.875rem;
+  background: #ffffff;
+  color: var(--text);
+  border: 1px solid var(--border-mid);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.directoryPage .directoryIntroSearch .field::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.directoryPage .directoryIntroSearch .field:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-color: var(--focus);
 }
