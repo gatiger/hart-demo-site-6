@@ -64,6 +64,24 @@
   margin-top: 1.25rem;
 }
 
+/* Commissioners card spacing fix */
+.commissionersListCard > .cardHeader {
+  padding: 1.5rem 1.5rem 1rem;
+}
+
+.commissionersListCard > .commList {
+  padding: 0 1.5rem 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .commissionersListCard > .cardHeader {
+    padding: 1.25rem 1.25rem 0.875rem;
+  }
+
+  .commissionersListCard > .commList {
+    padding: 0 1.25rem 1.25rem;
+  }
+}
 .commList{
   display: flex;
   flex-direction: column;
